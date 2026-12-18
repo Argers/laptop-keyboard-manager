@@ -1,0 +1,25 @@
+# Python 缓存与编译产物
+__pycache__/
+*.py[cod]
+*.pyo
+
+# PyInstaller 构建中间产物（最终 exe 在 交付_GUI合并版/ 中保留）
+build/
+dist/
+*.spec
+
+# 旧版 CLI 交付目录（已被 GUI 合并版取代）
+交付_U盘版/
+
+# 临时日志、截图、进程记录
+*.log
+*.png
+*_pid.txt
+running_pids.txt
+
+# 系统/编辑器杂项
+.DS_Store
+Thumbs.db
+
+# WorkBuddy 工作区内部数据（非项目文件）
+.workbuddy/
